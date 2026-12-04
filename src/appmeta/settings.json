@@ -1,0 +1,59 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "location": {
+      "label": "Where you are",
+      "description": "Pick your place on the map: the bar shows the stations nearest to it. Auto-detect finds only the rough area of your internet connection.",
+      "type": "geolocation",
+      "default": {
+        "mode": "auto",
+        "name": "Not set"
+      }
+    },
+    "radius": {
+      "label": "Search radius, m",
+      "type": "integer",
+      "default": 1000,
+      "min": 200,
+      "max": 10000,
+      "step": 100
+    },
+    "metro": {
+      "label": "Underground",
+      "description": "The metro or subway: the U-Bahn in Germany, the Tube in London, the Metro in Paris.",
+      "type": "boolean",
+      "default": true
+    },
+    "city": {
+      "label": "Suburban",
+      "description": "Fast city trains that run out to the suburbs: the S-Bahn, the RER in Paris, the Overground and the DLR in London.",
+      "type": "boolean",
+      "default": false
+    },
+    "train": {
+      "label": "Rail",
+      "description": "Regional and long-distance trains.",
+      "type": "boolean",
+      "default": false
+    },
+    "tram": {
+      "label": "Tram",
+      "description": "Trams and light rail.",
+      "type": "boolean",
+      "default": false
+    },
+    "bus": {
+      "label": "Bus",
+      "description": "City and regional buses and coaches.",
+      "type": "boolean",
+      "default": false
+    },
+    "ferry": {
+      "label": "Ferry",
+      "description": "Ferries and river boats.",
+      "type": "boolean",
+      "default": false
+    }
+  }
+}
