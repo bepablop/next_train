@@ -210,8 +210,8 @@ function trainOver(i: number, t: Train): Element[] {
   const out: Element[] = [];
   const mask = rect(`mask${i}`, 0, y, tail, 8, "#000000FF", 8);
   if (mask) out.push(mask);
-  // Black under the frame and between the wheels, so no text shows through there.
-  const under = rect(`under${i}`, tail, y + 5, w, 3, "#000000FF", 8);
+  // Black under the whole train, tram or bus, so no text shows through its gaps.
+  const under = rect(`under${i}`, tail, y, w, 8, "#000000FF", 8);
   if (under) out.push(under);
   parts.forEach(([dx, dy, w, h, part], k) => {
     const r = rect(`loco${i}_${k}`, tail + dx, y + dy, w, h, part === "body" ? body : LOCO_COLORS[part]!, part === "body" ? 9 : 10);
