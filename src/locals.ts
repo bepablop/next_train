@@ -1,6 +1,6 @@
-// Cities' own APIs, used where they know more than Transitous: live times where the worldwide feed
+// Local sources of live times, used where they know more than Transitous: live times where the worldwide feed
 // has only the timetable. Each takes a Transitous station and turns its id into the city's own.
-// All of them are open and need no key. Requests are shaped to keep answers small (see stream.ts).
+// None of them needs a key. Requests are shaped to keep answers small (see stream.ts).
 
 import { kindOf, euZone, parseTime, pick, tidy, type Departure, type Kind, type Modes, type Station } from "./model.ts";
 import { ascii, getJson, walkJson, type Path, type Scalar } from "./stream.ts";

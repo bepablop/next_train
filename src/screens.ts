@@ -1,5 +1,5 @@
-// Front 72x16 RGB: one departure, big — a square badge in the line's color, the destination, the
-// minutes large on the right, and that line's next trains in small print underneath.
+// Front 72x16 RGB: two departures, one per row: a badge in the line's color, the destination and
+// the minutes.
 // Back 160x80 grey: every departure nearby, soonest first, six at a time under the wheel. Device fonts are ASCII only.
 
 import type { Element } from "./device.ts";
